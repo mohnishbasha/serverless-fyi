@@ -96,6 +96,9 @@
       "lefthook",
       "sharp",
       "@resvg/resvg-js"
-    ]
+    ],
+    "overrides": {
+      "svgo>css-select": "^7.0.0"
+    }
   }
 }
