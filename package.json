@@ -64,7 +64,7 @@
     "cspell": "10.7.0",
     "eslint": "10.17.0",
     "eslint-plugin-astro": "3.2.3",
-    "fast-xml-parser": "5.12.1",
+    "fast-xml-parser": "5.12.2",
     "globals": "17.15.1",
     "hast-util-from-html": "2.1.0",
     "hast-util-select": "7.0.0",
