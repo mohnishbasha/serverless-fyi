@@ -285,7 +285,7 @@ Rules: only published, non-draft posts. Links point at the `.md` twin. Absolute 
 All published posts concatenated as clean Markdown, newest first. The file starts with `# 2 Minute Serverless` and a blockquote. Per post:
 
 ```md
----
+***
 
 # {title}
 
